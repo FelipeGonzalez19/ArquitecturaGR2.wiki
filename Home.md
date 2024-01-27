@@ -6,7 +6,7 @@
 * Juan Felipe González
 * Mateo Garzón Restrepo
 
-## Backlog Aquitectura
+## Backlog Arquitectura
 | Atributo de Calidad | Historia de Arquitectura | 
 | -- | -- | 
 | Latencia | Como deportista, cuando seleccione la opción de recibir recomendaciones de eventos y lugares, dado que  el sistema opera normalmente quiero ver las recomendaciones de la plataforma para poder informarme sobre ellas. Esto debe ocurrir en menos de dos segundos. |
