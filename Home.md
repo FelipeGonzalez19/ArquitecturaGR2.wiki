@@ -7,8 +7,9 @@
 * Mateo Garzón Restrepo
 
 ## Backlog Aquitectura
-Atributo de Calidad | Historia de Arquitectura | 
--- | -- | 
-Latencia | Como deportista, cuando seleccione la opción de recibir recomendaciones de eventos y lugares, dado que  el sistema opera normalmente quiero ver las recomendaciones de la plataforma para poder informarme sobre ellas. Esto debe ocurrir en menos de dos segundos. |
-Disponibilidad | Como deportista, cuando seleccione el servicio de recomendación de acompañantes y alimentación, dado que el ambiente opera normalmente, quiero acceder al servicio sin interrupciones para tener una experiencia fluida. Esto debe ocurrir el 100% de las veces. |
-Disponibilidad | Como deportista, cuando seleccione la opción de registro de usuario, dado que el sistema opera normalmente quiero que la opción este disponible para registrarme correctamente en la aplicación. Esto debe ocurrir el 100% de las veces (24 horas del día, los 7 días de la semana, durante todo el año.)|
+| Atributo de Calidad | Historia de Arquitectura | 
+| -- | -- | 
+| Latencia | Como deportista, cuando seleccione la opción de recibir recomendaciones de eventos y lugares, dado que  el sistema opera normalmente quiero ver las recomendaciones de la plataforma para poder informarme sobre ellas. Esto debe ocurrir en menos de dos segundos. |
+| Disponibilidad | Como deportista, cuando seleccione el servicio de recomendación de acompañantes y alimentación, dado que el ambiente opera normalmente, quiero acceder al servicio sin interrupciones para tener una experiencia fluida. Esto debe ocurrir el 100% de las veces. |
+| Disponibilidad | Como deportista, cuando seleccione la opción de registro de usuario, dado que el sistema opera normalmente quiero que la opción este disponible para registrarme correctamente en la aplicación. Esto debe ocurrir el 100% de las veces (24 horas del día, los 7 días de la semana, durante todo el año.)|
+| Disponibilidad | Como deportista, cuando esté realizando una sesión de ejercicio, dado que el sistema opera normalmente, quiero que la opción del sistema de monitoreo esté disponible. Esto debe ocurrir el 100% de las veces (24 horas del día, los 7 días de la semana, durante todo el año.)
