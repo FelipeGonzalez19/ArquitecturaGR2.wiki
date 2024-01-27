@@ -6,4 +6,7 @@
 * Juan Felipe González
 * Mateo Garzón Restrepo
 
-## Lista ASR
+## Backlog Aquitectura
+Atributo de Calidad | Historia de Arquitectura | 
+-- | -- | 
+| |
