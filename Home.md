@@ -2,7 +2,7 @@
 
 ## Integrantes
 * Felipe Muñoz
-* Mateo Diaz
+* Mateo Andrés Diaz Forero
 * Juan Felipe González
 * Mateo Garzón Restrepo
 
